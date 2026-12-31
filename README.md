@@ -1,10 +1,10 @@
 # Quick Medicine · 喝药无后摇与自动补药
 
-Act sooner after a dose takes effect and queue one R or T press during a grounded light attack, heavy attack or dodge. Use F9 to control this and automatic one-dose refills separately.
+Try to drink during a grounded light attack, heavy attack or dodge, then act sooner once the medicine takes effect. An optional refill restores one dose each time either equipped medicine runs out.
 
-药品生效后提前收招，地面轻攻、重攻或闪避时可以提前按一次 R 或 T 接上喝药。按 F9 可分别开关「喝药无后摇」和「自动补药」，每个药槽用尽时只补一瓶。
+地面轻攻、重攻或闪避时可以按键尝试喝药，药品生效后提前收招。自动补药可单独开关，上下两槽各自用尽时只补一瓶。
 
-[**Download · 下载主文件**](https://www.nexusmods.com/phantombladezero/mods/2232?tab=files)　·　[Nexus Mods](https://www.nexusmods.com/phantombladezero/mods/2232)　·　Phantom Blade Zero · 影之刃零
+[**Download · 下载主文件**](https://www.nexusmods.com/phantombladezero/mods/2232?tab=files)　·　[Nexus Mods](https://www.nexusmods.com/phantombladezero/mods/2232)　·　[中文安装](#zh-install)　·　[中文按键说明](#zh-controls)
 
 ## Gameplay · 实机演示
 
@@ -24,15 +24,17 @@ https://github.com/user-attachments/assets/cdaa43a0-d197-4728-8ea6-e158e5a9321c
 
 **Required** [Mods Menu](https://www.nexusmods.com/phantombladezero/mods/149?tab=files)　·　**Mod** [Quick Medicine](https://www.nexusmods.com/phantombladezero/mods/2232?tab=files)
 
-First install? Get two ZIPs, one for the menu and one for the mod. The menu main file includes the loader. Skip it if Mods Menu already works. You can skip Optional files. The menu settings were checked with Mods Menu 1.5.0.
+For Phantom Blade Zero on Steam, get two ZIPs from **Files → Main files**. The Mods Menu main file includes the loader. If your menu already works, you only need Quick Medicine. No optional files are required. The menu was checked with Mods Menu 1.5.0.
 
-Under **Files → Main files**, choose **Mod manager download** for Vortex or **Manual download** for a ZIP. Use one method per package.
+Choose **Mod manager download** for Vortex or **Manual download** to install the ZIP yourself. Use one method per package.
+
+<a id="zh-install"></a>
 
 **前置** [Mods Menu](https://www.nexusmods.com/phantombladezero/mods/149?tab=files)　·　**本体** [喝药无后摇与自动补药](https://www.nexusmods.com/phantombladezero/mods/2232?tab=files)
 
-首次只需两个 ZIP，前置和本体各一个。前置主包已含加载器，如果已经能正常打开 Mods Menu，只需下载本体。无需另下 Optional files。 菜单设置已在 Mods Menu 1.5.0 上核对。
+适用于 Steam 版《影之刃零》。首次安装从 **Files → Main files** 下载两个 ZIP，前置和本体各一个。前置主包已含加载器，若能正常打开 Mods Menu，只需下载本体。无需另下 Optional files。菜单已在 Mods Menu 1.5.0 上核对。
 
-在 **Files → Main files** 选一种方式。用 Vortex 点 **Mod manager download**，自己解压点 **Manual download**。同一包只装一次。
+使用 Vortex 请点 **Mod manager download**，自行解压请点 **Manual download**。同一包只装一次。
 
 ## Install and verify · 新手安装与验证
 
@@ -42,13 +44,13 @@ Under **Files → Main files**, choose **Mod manager download** for Vortex or **
 
 1. Close the game. Enable the [Phantom Blade Zero extension](https://www.nexusmods.com/site/mods/2452) in Vortex. Use hardlink deployment with the staging folder on the game drive.
 2. If needed, click **Mod manager download** on the menu main file. Install, enable and deploy Mods Menu in Vortex.
-3. Use the same button for your selected mod files. Install, enable and deploy in Vortex. Skip to the in-game check below.
+3. Click **Mod manager download** on the Quick Medicine main file. Install, enable and deploy it in Vortex. Restart the game and follow the in-game check below.
 
 **简体中文**
 
 1. 退出游戏，在 Vortex 启用[《影之刃零》游戏扩展](https://www.nexusmods.com/site/mods/2452)。暂存目录和游戏放在同一盘，选择硬链接部署。
 2. 首次安装先在前置页点 **Mod manager download**，回到 Vortex 安装、启用并部署 Mods Menu。
-3. 在本体页对所需主文件点同一按钮，在 Vortex 安装、启用并部署。然后直接看下方的「进游戏检查」。
+3. 在本体主文件旁点 **Mod manager download**，回到 Vortex 安装、启用并部署本体。重启游戏，按下方「进游戏检查」验证。
 
 ### Option B · Manual installation · 方式二 · 手动安装
 
@@ -76,31 +78,47 @@ Close the game. In Vortex, disable the old copy, then install, enable and deploy
 
 ### In-game check · 进游戏检查
 
-In Settings on the title screen, look for the Mods Menu tab with two gears. Load a save, press **F9** and open **Quick Medicine**. Look for **Skip recovery** and **Auto refill**. With Auto refill on, use the last R dose while T still has doses left. R should return to one and T should stay unchanged.
+Open Settings on the title screen and look for the two gears on the last tab, **Mods Menu**. Load a save, press **F9** and open **Quick Medicine**. Look for **Skip recovery** and **Auto refill**. With Auto refill on, close Settings and use the last dose in the lower slot while the upper slot still has doses left. Only the lower slot should refill to one.
 
-在标题界面打开「设置」，最后一页应有双齿轮图标的 Mods Menu。读档后按 **F9**，进入「喝药无后摇与自动补药」，检查「喝药无后摇」和「自动补药」两个开关。开启自动补药，在 T 槽还有药时喝掉 R 槽最后一瓶，R 应补回一瓶，T 的数量不变。
+在标题界面打开「设置」，最后一页应有双齿轮图标的 Mods Menu。读档后按 **F9**，进入「喝药无后摇与自动补药」，检查「喝药无后摇」和「自动补药」两个开关。开启自动补药并关闭设置，在上槽还有药时喝掉下槽最后一瓶，下槽应补回一瓶，上槽数量不变。
 
 ## Features and controls · 功能与按键
 
-Press **F9**, select **Quick Medicine** and press **Enter** or click its name. Use **Left/Right** or click either option to toggle it. Both start on. Close Settings to apply changes.
+Press **F9** or your custom menu key, then open **Quick Medicine** with **Enter** or a click. Use **Left/Right** or click each option to toggle it. Both default to **On**. Close Settings to apply changes.
 
-**Skip recovery** shortens the end of the drinking motion. The game still handles the windup, dose cost and effects. If interrupted before the effect starts, the mod leaves the action alone. You decide when to drink.
+| Medicine slot | Default controller button | Default keyboard key |
+| --- | --- | --- |
+| Lower | **D-pad Down ↓** | **R** |
+| Upper | **D-pad Up ↑** | **T** |
 
-**During combat**, turn on Skip recovery and make sure the slot has a dose left. Press **R** or **T** once during a grounded light attack, heavy attack or dodge. If drinking cannot start yet, the mod remembers the latest press for up to **0.8 seconds** and tries once when the game allows it. It never forces a cancel. Getting staggered, opening a menu or changing the medicine clears the request. Long moves can outlast the buffer. Special moves and stances do not support queued drinks.
+Use your current in-game bindings if you remapped either slot. F9 help shows the defaults. You still press the button for each drink.
 
-**Auto refill** checks both equipped medicines independently, including healing and utility medicines. Each time a slot reaches zero, it gets one dose. This also works when loading a save with a depleted medicine equipped. No extra doses are added while any remain in that slot. Other items and capacity stay unchanged.
+**Skip recovery** lets you act sooner once the medicine takes effect. Press a medicine button during a grounded light attack, heavy attack or dodge to try to start drinking while the move continues. If the drink cannot start immediately, the mod keeps only the latest press for up to **0.8 seconds**. A hit, a different move, a menu, a change of medicine or a change to its bindings clears the pending press.
 
-Use R or T to drink, or your remapped keys. Refills work in and out of combat. The mod never drinks on its own.
+The game handles the windup, dose cost and effect. Taking a hit, chaining another attack or starting a perfect dodge can interrupt a drink before it takes effect. The mod adds no stagger resistance and skips airborne actions, special moves, stances, executions and cutscenes.
 
-按 **F9**，选中「喝药无后摇与自动补药」后按 **Enter** 或点击名称进入。用**左右方向键**或点击选项分别开关。两项默认开启，关闭设置后生效。
+**Auto refill** works in and out of combat for both healing and utility medicines. Each equipped slot gets one dose when it reaches zero, including on loading a save. Slots with doses left, other items and carrying capacity stay unchanged.
 
-**喝药无后摇**　在药品生效后提前收招，保留原版前摇、消耗和药效。生效前被打断时不会提前结束动作。每次喝药都需要你主动按键。
+Drinking during attacks and dodges, controller input and remapped buttons still need in-game confirmation.
 
-**战斗中接续喝药**　开启「喝药无后摇」并确保对应药槽还有药。在地面轻攻、重攻或闪避中按一次 **R** 或 **T**。如果当下不能喝药，最多暂存最后一次按键 **0.8 秒**，在游戏允许时尝试接上一次喝药，不强制中断当前动作。受击硬直、打开菜单或更换药品会取消暂存。动作过长时，按键可能已过期。特殊招式和架势中不暂存按键。
+<a id="zh-controls"></a>
 
-**自动补药**　两个已装备药槽独立判断，回血药和功能药都支持。每次用尽都补一瓶，读档时已装备的药品余量为零也会补。槽内还有药时不增加，不改其他物品或携带上限。
+按 **F9** 或自定义菜单键，选中「喝药无后摇与自动补药」后按 **Enter** 或点击名称进入。用**左右方向键**或点击选项分别开关。两项默认开启，关闭设置后生效。
 
-照常按 R 或 T 主动喝药，改过键就用自定按键。战斗内外都能补药，MOD 不会自动喝药。
+| 药槽 | 手柄默认按键 | 键盘默认按键 |
+| --- | --- | --- |
+| 下槽 | **十字键下 ↓** | **R** |
+| 上槽 | **十字键上 ↑** | **T** |
+
+在游戏里改过键就用改后的按键。F9 说明显示默认按键。每次喝药仍需手动按键。
+
+**喝药无后摇**　药品生效后提前收招。在地面轻攻、重攻或闪避中按一下喝药键，角色会尝试边做动作边喝药。无法立即开始时，只保留最后一次按键，最长 **0.8 秒**。受击、切换动作、打开菜单、更换药品或更改该槽按键都会取消暂存。
+
+前摇、消耗和药效由游戏处理。药品生效前受击、接下一段攻击或触发完美闪避，都可能打断喝药。MOD 不额外增加霸体，空中、特殊招式、架势、处决及过场期间不会额外启动喝药。
+
+**自动补药**　战斗内外都生效，支持回血药和功能药。上下两槽分别判断，已装备的药品每次用尽都补一瓶，读档时已用尽也会补。还有药时不增加，不改其他物品或携带上限。
+
+攻击和闪避中喝药、手柄按键与改键的实际表现仍需实机确认。
 
 ## FAQ · 常见问题
 
@@ -108,18 +126,18 @@ Use R or T to drink, or your remapped keys. Refills work in and out of combat. T
 
 **Menu works but the mod is missing?** Check for a second nested ProjectPBZ folder. Look for `ProjectPBZ/Content/JavaScript/PBZModsMenu/Mods/PBZQuickMedicine/main.js`. If disabled under Load at next start, enable it and restart. If marked Failed, open Support.
 
-**No refill?** Enable Auto refill and check the equipped slot. It must reach zero. The mod waits during loading, pauses, cutscenes and forced loadouts. Avoid other mods that change drinking or refills.
+**No effect?** Check that the relevant option is on and close Settings. For combat, check your current medicine bindings and make sure you have a dose. For refills, the slot must reach zero. The mod waits during loading, pauses, cutscenes and forced loadouts. Disable other mods that change drinking or refills to rule out conflicts.
 
 **设置里没有 Mods Menu？** 检查游戏文件夹里有没有 `platform/steam/hid.dll` 和 `ProjectPBZ/Content/JavaScript/PBZModsMenu/bootstrap.js`。若同名文件已被占用，查看[前置排查说明](https://www.nexusmods.com/phantombladezero/mods/149)。
 
 **能打开菜单，却找不到本体？** 检查有没有多套一层 ProjectPBZ。脚本应在 `ProjectPBZ/Content/JavaScript/PBZModsMenu/Mods/PBZQuickMedicine/main.js`。在 Load at next start 里启用被停用的项目并重启。显示 Failed 时查看 Support。
 
-**没补药？** 打开「自动补药」，检查已装备的药槽是否已经用尽。加载、暂停、过场和剧情强制装备期间暂停处理。避免同时使用其他改动喝药动作或补药的 MOD。
+**有菜单但没效果？** 确认相应开关已开启并关闭设置。战斗中喝药请检查当前按键绑定和药槽余量。自动补药要等该槽用尽才触发。加载、暂停、过场和剧情强制装备期间暂停处理。可先停用其他改动喝药动作或补药的 MOD 排查冲突。
 
 ## Uninstall · 卸载
 
-Close the game. In Vortex, disable the mod and redeploy. For a manual install, remove only the mod files listed below. Keep the shared menu, loader, settings and saves. A refilled dose may remain in your save.
+Close the game. In Vortex, disable Quick Medicine and redeploy. For a manual install, remove only the file below. Keep the shared menu, loader, other mods, settings and saves. A refilled dose may remain in your save.
 
-退出游戏。用 Vortex 安装的，停用本体后重新部署。手动安装只移除下方列出的本体文件。保留共用的 Mods Menu、加载器、个人设置和存档。已补回的药品可能留在存档里。
+退出游戏。用 Vortex 安装的，停用本体后重新部署。手动安装只移除下方列出的本体文件。保留共用的 Mods Menu、加载器、其他 MOD、个人设置和存档。已补回的药品可能留在存档里。
 
 `ProjectPBZ/Content/JavaScript/PBZModsMenu/Mods/PBZQuickMedicine/main.js`
